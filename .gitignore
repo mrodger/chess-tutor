@@ -1,0 +1,12 @@
+.env
+*.secrets.env
+__pycache__/
+*.pyc
+*.pyo
+*.db
+data/
+memory/current_game.json
+memory/session_history.json
+memory/long_term_patterns.json
+memory/recent_games.md
+memory/long_term.md

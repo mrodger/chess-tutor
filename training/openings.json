@@ -1,0 +1,119 @@
+{
+  "openings": [
+    {
+      "eco": "A00",
+      "name": "Uncommon Opening",
+      "moves": "",
+      "notes": "Non-standard first moves. White should aim for centre control."
+    },
+    {
+      "eco": "B00",
+      "name": "King's Pawn Opening (irregular)",
+      "moves": "1.e4",
+      "notes": "1.e4 controls d5+f5, opens diagonals for Bc1 and Qd1."
+    },
+    {
+      "eco": "B20",
+      "name": "Sicilian Defence",
+      "moves": "1.e4 c5",
+      "notes": "Most popular Black response to 1.e4. Black fights for d4 without symmetry. Sharp play, dynamic imbalances. White gets space; Black gets counterplay on the queenside."
+    },
+    {
+      "eco": "B23",
+      "name": "Sicilian — Closed",
+      "moves": "1.e4 c5 2.Nc3",
+      "notes": "White avoids Open Sicilian. Safer, strategic. Good if you dislike Sicilian theory."
+    },
+    {
+      "eco": "C00",
+      "name": "French Defence",
+      "moves": "1.e4 e6",
+      "notes": "Black prepares ...d5. Solid but can lead to passive light-squared bishop. Plans: ...c5 to attack White's centre."
+    },
+    {
+      "eco": "C10",
+      "name": "French — Rubinstein",
+      "moves": "1.e4 e6 2.d4 d5 3.Nc3 dxe4",
+      "notes": "Black releases tension immediately. Solid, easy development."
+    },
+    {
+      "eco": "B10",
+      "name": "Caro-Kann Defence",
+      "moves": "1.e4 c6",
+      "notes": "Solid, similar to French but avoids bad bishop problem. Black plays ...d5 next. Very solid for intermediate players."
+    },
+    {
+      "eco": "C60",
+      "name": "Ruy Lopez (Spanish Game)",
+      "moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5",
+      "notes": "One of the oldest and most respected openings. White pressures the knight defending e5. Long strategic battles. Learn this for a complete White repertoire."
+    },
+    {
+      "eco": "C54",
+      "name": "Italian Game — Giuoco Piano",
+      "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4",
+      "notes": "White develops bishop to active square. More direct than Ruy Lopez. Good for attacking players."
+    },
+    {
+      "eco": "C44",
+      "name": "Scotch Game",
+      "moves": "1.e4 e5 2.Nf3 Nc6 3.d4",
+      "notes": "White immediately challenges the centre. Active play, opens the game quickly. Favoured by Kasparov."
+    },
+    {
+      "eco": "D00",
+      "name": "Queen's Pawn (various)",
+      "moves": "1.d4",
+      "notes": "Closed openings. Less forcing than 1.e4. Many positional battles. Good for strategic players."
+    },
+    {
+      "eco": "D10",
+      "name": "Slav Defence",
+      "moves": "1.d4 d5 2.c4 c6",
+      "notes": "Solid defence. Black supports d5 without blocking Bc8. Good long-term structure."
+    },
+    {
+      "eco": "D50",
+      "name": "Queen's Gambit Declined",
+      "moves": "1.d4 d5 2.c4 e6",
+      "notes": "Classical, solid. Black accepts a slight space disadvantage for solid structure. Key plan: develop Bc8, break with ...c5."
+    },
+    {
+      "eco": "D20",
+      "name": "Queen's Gambit Accepted",
+      "moves": "1.d4 d5 2.c4 dxc4",
+      "notes": "Black takes the pawn. White gets centre control; Black aims for quick development to challenge it. ...e5 is the key equalising move."
+    },
+    {
+      "eco": "E60",
+      "name": "King's Indian Defence",
+      "moves": "1.d4 Nf6 2.c4 g6",
+      "notes": "Dynamic, aggressive. Black allows White to build a big centre then attacks it. Favourite of Fischer and Kasparov. High counterplay potential."
+    },
+    {
+      "eco": "A10",
+      "name": "English Opening",
+      "moves": "1.c4",
+      "notes": "Flexible. White controls d5, transposes into many systems. Good if you want to avoid opponent's prepared lines."
+    },
+    {
+      "eco": "A07",
+      "name": "Réti Opening",
+      "moves": "1.Nf3",
+      "notes": "Hypermodern. White develops knight first, delays pawn to centre. Plans: fianchetto with g3, Bg2, then fight for centre from distance."
+    },
+    {
+      "eco": "B06",
+      "name": "Modern Defence",
+      "moves": "1.e4 g6",
+      "notes": "Hypermodern. Black allows White centre then undermines it. Flexible, avoids much theory."
+    }
+  ],
+  "study_priority": [
+    "Learn one solid opening as White (recommend: 1.e4 → Ruy Lopez or Italian)",
+    "Learn one solid response to 1.e4 as Black (recommend: Caro-Kann or Sicilian Closed)",
+    "Learn one solid response to 1.d4 as Black (recommend: QGD or King's Indian)",
+    "Focus on principles first, memorised lines second",
+    "Study 3-5 key variations deeply rather than 20 superficially"
+  ]
+}

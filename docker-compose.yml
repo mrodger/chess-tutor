@@ -1,0 +1,26 @@
+services:
+  chess-tutor:
+    build: .
+    container_name: chess-tutor
+    runtime: gvisor
+    ports:
+      - "127.0.0.1:8101:8101"
+      - "0.0.0.0:8102:8101"
+    volumes:
+      - chess-data:/data
+      - ./memory:/memory    # 3-layer memory (bind mount — inspect without entering container)
+      - ./static:/app/static  # live reload static files without rebuild
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - OPENAI_MODEL=${OPENAI_MODEL:-gpt-4o-mini}
+      - DEFAULT_SKILL=${DEFAULT_SKILL:-10}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8101/api/game/state')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s
+
+volumes:
+  chess-data:

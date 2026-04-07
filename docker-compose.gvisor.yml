@@ -1,0 +1,5 @@
+# Overlay for gVisor sandboxed deployment (VM 105 or any runsc-capable host)
+# Usage: docker compose -f docker-compose.yml -f docker-compose.gvisor.yml up -d
+services:
+  chess-tutor:
+    runtime: gvisor
